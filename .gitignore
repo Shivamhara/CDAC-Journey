@@ -1,0 +1,28 @@
+# Eclipse software installation
+eclipse-jee-*/
+**/eclipse-jee-*/
+**/eclipse/
+**/node_modules/
+
+# Java generated files
+*.class
+bin/
+target/
+build/
+out/
+
+# Eclipse settings
+.classpath
+.project
+.settings/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Eclipse downloaded software
+Core_Java_module/eclipse-jee-2026-06-R-win32-x86_64.zip
+Core_Java_module/eclipse-jee-2026-06-R-win32-x86_64/

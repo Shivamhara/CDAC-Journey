@@ -1,0 +1,20 @@
+Q1. Create an Employee class with the following members: 
+id, name, mobileNo, email, department, designation, salary 
+Use  
+ArrayList<Employee> employeeList; 
+Employee ID should be automatically generated. 
+Design a menu-driven application with the following options: 
+1. Add Employee 
+2. Display All Employees 
+3. Search Employee by ID 
+4. Search Employee by Name 
+5. Modify Employee 
+6. Delete Employee 
+7. Display Employees by Department 
+8. Save Employees to File 
+9. Read Employees from File 
+10. Exit 
+
+While implementing the above menu, handle appropriate exception 
+ Invalid numeric input while entering salary.  
+ Invalid employee ID while searching/modifying/deleting.  
