@@ -1,28 +1,17 @@
-# Eclipse software installation
-eclipse-jee-*/
-**/eclipse-jee-*/
-**/eclipse/
-**/node_modules/
+# Visual Studio
+.vs/
+*.user
+*.suo
 
-# Java generated files
+# .NET build files
+[Bb]in/
+[Oo]bj/
+TestResults/
+
+# Eclipse workspace
+.metadata/
 *.class
-bin/
-target/
-build/
-out/
 
-# Eclipse settings
-.classpath
-.project
-.settings/
-
-# IDE
-.idea/
-.vscode/
-
-# Logs
-*.log
-
-# Eclipse downloaded software
-Core_Java_module/eclipse-jee-2026-06-R-win32-x86_64.zip
-Core_Java_module/eclipse-jee-2026-06-R-win32-x86_64/
+# Windows temporary files
+Thumbs.db
+Desktop.ini
